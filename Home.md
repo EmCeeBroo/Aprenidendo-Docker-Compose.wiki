@@ -1,1 +1,1 @@
-¡Bienvenido al wiki «Aprender Docker Compose para la gestión del conocimiento de ETP»!
+¡Bienvenido al wiki Aprender Docker Compose para la gestión del conocimiento de ETP!
